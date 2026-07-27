@@ -1,7 +1,24 @@
 {
   "schema_version": 1,
-  "latest": "v1.64.0",
+  "latest": "v1.65.0",
   "releases": [
+    {
+      "version": "v1.65.0",
+      "published_at": "2026-07-27T15:38:23Z",
+      "notes": "\n### Added\n\n- Added first-class Reusable Block pages stored as portable Markdown under `templates/blocks`,\n  including starter Clue and Session Opening blocks for new vaults.\n- Added `/block` insertion, toolbar insertion, and command palette actions so a block can be copied\n  into the current page without keeping a live reference to the source.\n- Added first-class Campaign State pages for clocks, counters, flags, and other table-running state,\n  plus `/state` insertion for normal wikilinks to those state pages.\n- Added Generator Workbench support for finite Random Table decks and bags, including clear copy when\n  a generated result consumes a saved deck/bag pool.\n\n### Changed\n\n- Updated English and pt-BR page type labels, starter content, guide notes, and roadmap status for\n  reusable blocks, campaign state, and finite-pool generators.\n\n\n",
+      "assets": {
+        "macos": {
+          "url": "https://github.com/squiter/moonvault-site/releases/download/v1.65.0/Moonvault_1.65.0_macOS.app.zip",
+          "size": 20889026,
+          "name": "Moonvault_1.65.0_macOS.app.zip"
+        },
+        "windows": {
+          "url": "https://github.com/squiter/moonvault-site/releases/download/v1.65.0/Moonvault_1.65.0_x64_en-US.msi",
+          "size": 19210240,
+          "name": "Moonvault_1.65.0_x64_en-US.msi"
+        }
+      }
+    },
     {
       "version": "v1.64.0",
       "published_at": "2026-07-23T21:05:21Z",
