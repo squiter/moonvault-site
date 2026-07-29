@@ -1,19 +1,19 @@
 {
-  "version": "v1.65.1",
-  "notes": "\n### Fixed\n\n- Fixed Reusable Block insertion in the Live editor so expanded blocks render their Markdown\n  immediately instead of showing raw Markdown syntax in the page.\n\n### Changed\n\n- Added focused docs for Reusable Blocks and Campaign State, including English and pt-BR usage\n  examples, and expanded the release smoke checks for `/block` and `/state`.\n\n\n",
-  "pub_date": "2026-07-29T13:43:19Z",
+  "version": "v1.66.0",
+  "notes": "\n### Added\n\n- Added a vault switcher that shows recent vaults before opening the system folder picker, marks the\n  current vault, and remains available from both the sidebar and command palette.\n- Added English and Brazilian Portuguese guidance for returning to a recent vault without needing to\n  remember where its folder is stored.\n\n### Changed\n\n- Hardened native filesystem commands, vault-relative path validation, Tauri permissions, and the\n  production content security policy while keeping local Markdown, images, exports, and updates\n  working.\n- Split optional 3D dice code out of the main startup bundle and expanded frontend and Rust quality\n  checks for safer future maintenance.\n\n### Fixed\n\n- Fixed campaign renaming so campaign-owned pages and campaign folders keep their relationships after\n  a rename.\n- Kept tall dialogs usable on shorter screens and made recent-vault storage bounded,\n  duplicate-free, and resilient to invalid saved values.\n\n\n",
+  "pub_date": "2026-07-29T19:15:53Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUVBsMXBrQkpNeGF4VThqZFFNb01ORCtYSnNBdWlsR0ZMdklaZHFTcld2WW84SlhyUFkyZUduN0lrMlN6TGVCeTNjOEVaZUpSK0FkNkpkWUYwd0pORlhuclU4c1BZSmdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg1MzMyNDQyCWZpbGU6TW9vbnZhdWx0XzEuNjUuMV94NjRfZW4tVVMubXNpLnppcAp5N0xBVElhaXBEOGNQYVIrZWxJNUgrcUlwYzFkT1Mza2xSRWtaUmdIU1FGZVg1cW5sMzh4ZmY5RGFZalZSYVpEMEZIclF6QThOVFN1cUpmUStuUVFDdz09Cg==",
-      "url": "https://github.com/squiter/moonvault-site/releases/download/v1.65.1/Moonvault_1.65.1_x64_en-US.msi.zip"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUVBsMXBrQkpNeGI0Vy9lZkNPN0RRb3FoenRpaCt4VUpDOXVaUEdJRkc4MVFybXY2NDNtT2tTdVNVMXRFUDlBS0tsRlk5Q0c5eFJydHZYWXgrM0lIcHVSUWdNNW9yamc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg1MzUyMjEwCWZpbGU6TW9vbnZhdWx0XzEuNjYuMF94NjRfZW4tVVMubXNpLnppcApRU0RLSGRXeURHYlB5OFgxT3pSMzB4SXl0R0owaWlpWkhVQURrK2ErYmNreEdkTGNtSHJ1c1BMREw1OS9EdnM2b2tSVWtoakNsdmdPdi94Q1RDdktCZz09Cg==",
+      "url": "https://github.com/squiter/moonvault-site/releases/download/v1.66.0/Moonvault_1.66.0_x64_en-US.msi.zip"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUVBsMXBrQkpNeFNoTENpazExSGdxano5cGFJN1dCL1pQdUM4NVdlQmpDS1J6VGJJWHFNL2tZb3NkNlVpVGVQY1drbWJzYVlKT1lpVGloUmh1b3BRM0N2Q1hQT3FnNmc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg1MzMxNzM5CWZpbGU6TW9vbnZhdWx0LmFwcC50YXIuZ3oKRGkxOFd1bm5rY0ljMWp3eTJEYjFlZUFhUTJYcHJVbVV3N2ZIQ2U3MDg4aCtSNGtLNE1HQlFaL2pVQzVPUVNVdXhZZ3NXUjVyOGlRTFZMTHJwTmlhRHc9PQo=",
-      "url": "https://github.com/squiter/moonvault-site/releases/download/v1.65.1/Moonvault_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUVBsMXBrQkpNeFhhaTVaakNYaTc5OVlEdkg3bmhqeFI0RTdrTGZNdkFSdFBGY01BUHlhWUh3WE5yb1kzdzQ1S2hiNWxEL2YyaFdLUTZoYUNQYlVReTBMZEZCWHdvV0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg1MzUwOTM3CWZpbGU6TW9vbnZhdWx0LmFwcC50YXIuZ3oKZFpFTCtaK0NYSGU5TERtbkNnaTNYM3QrbkR5d1Mzb2RDcDZHZmU1NWR0Q1BSRGdMMHU3ZEdyTFZHNy9TVUZBc01scTF3V3cxUEtrMzlwUTZpNzVDQnc9PQo=",
+      "url": "https://github.com/squiter/moonvault-site/releases/download/v1.66.0/Moonvault_aarch64.app.tar.gz"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUVBsMXBrQkpNeFNoTENpazExSGdxano5cGFJN1dCL1pQdUM4NVdlQmpDS1J6VGJJWHFNL2tZb3NkNlVpVGVQY1drbWJzYVlKT1lpVGloUmh1b3BRM0N2Q1hQT3FnNmc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg1MzMxNzM5CWZpbGU6TW9vbnZhdWx0LmFwcC50YXIuZ3oKRGkxOFd1bm5rY0ljMWp3eTJEYjFlZUFhUTJYcHJVbVV3N2ZIQ2U3MDg4aCtSNGtLNE1HQlFaL2pVQzVPUVNVdXhZZ3NXUjVyOGlRTFZMTHJwTmlhRHc9PQo=",
-      "url": "https://github.com/squiter/moonvault-site/releases/download/v1.65.1/Moonvault_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUVBsMXBrQkpNeFhhaTVaakNYaTc5OVlEdkg3bmhqeFI0RTdrTGZNdkFSdFBGY01BUHlhWUh3WE5yb1kzdzQ1S2hiNWxEL2YyaFdLUTZoYUNQYlVReTBMZEZCWHdvV0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg1MzUwOTM3CWZpbGU6TW9vbnZhdWx0LmFwcC50YXIuZ3oKZFpFTCtaK0NYSGU5TERtbkNnaTNYM3QrbkR5d1Mzb2RDcDZHZmU1NWR0Q1BSRGdMMHU3ZEdyTFZHNy9TVUZBc01scTF3V3cxUEtrMzlwUTZpNzVDQnc9PQo=",
+      "url": "https://github.com/squiter/moonvault-site/releases/download/v1.66.0/Moonvault_aarch64.app.tar.gz"
     }
   }
 }

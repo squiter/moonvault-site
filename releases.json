@@ -1,7 +1,24 @@
 {
   "schema_version": 1,
-  "latest": "v1.65.1",
+  "latest": "v1.66.0",
   "releases": [
+    {
+      "version": "v1.66.0",
+      "published_at": "2026-07-29T19:15:53Z",
+      "notes": "\n### Added\n\n- Added a vault switcher that shows recent vaults before opening the system folder picker, marks the\n  current vault, and remains available from both the sidebar and command palette.\n- Added English and Brazilian Portuguese guidance for returning to a recent vault without needing to\n  remember where its folder is stored.\n\n### Changed\n\n- Hardened native filesystem commands, vault-relative path validation, Tauri permissions, and the\n  production content security policy while keeping local Markdown, images, exports, and updates\n  working.\n- Split optional 3D dice code out of the main startup bundle and expanded frontend and Rust quality\n  checks for safer future maintenance.\n\n### Fixed\n\n- Fixed campaign renaming so campaign-owned pages and campaign folders keep their relationships after\n  a rename.\n- Kept tall dialogs usable on shorter screens and made recent-vault storage bounded,\n  duplicate-free, and resilient to invalid saved values.\n\n\n",
+      "assets": {
+        "macos": {
+          "url": "https://github.com/squiter/moonvault-site/releases/download/v1.66.0/Moonvault_1.66.0_macOS.app.zip",
+          "size": 20907160,
+          "name": "Moonvault_1.66.0_macOS.app.zip"
+        },
+        "windows": {
+          "url": "https://github.com/squiter/moonvault-site/releases/download/v1.66.0/Moonvault_1.66.0_x64_en-US.msi",
+          "size": 19234816,
+          "name": "Moonvault_1.66.0_x64_en-US.msi"
+        }
+      }
+    },
     {
       "version": "v1.65.1",
       "published_at": "2026-07-29T13:43:19Z",
