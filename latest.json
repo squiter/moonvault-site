@@ -1,19 +1,19 @@
 {
-  "version": "v1.65.0",
-  "notes": "\n### Added\n\n- Added first-class Reusable Block pages stored as portable Markdown under `templates/blocks`,\n  including starter Clue and Session Opening blocks for new vaults.\n- Added `/block` insertion, toolbar insertion, and command palette actions so a block can be copied\n  into the current page without keeping a live reference to the source.\n- Added first-class Campaign State pages for clocks, counters, flags, and other table-running state,\n  plus `/state` insertion for normal wikilinks to those state pages.\n- Added Generator Workbench support for finite Random Table decks and bags, including clear copy when\n  a generated result consumes a saved deck/bag pool.\n\n### Changed\n\n- Updated English and pt-BR page type labels, starter content, guide notes, and roadmap status for\n  reusable blocks, campaign state, and finite-pool generators.\n\n\n",
-  "pub_date": "2026-07-27T15:38:23Z",
+  "version": "v1.65.1",
+  "notes": "\n### Fixed\n\n- Fixed Reusable Block insertion in the Live editor so expanded blocks render their Markdown\n  immediately instead of showing raw Markdown syntax in the page.\n\n### Changed\n\n- Added focused docs for Reusable Blocks and Campaign State, including English and pt-BR usage\n  examples, and expanded the release smoke checks for `/block` and `/state`.\n\n\n",
+  "pub_date": "2026-07-29T13:43:19Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUVBsMXBrQkpNeFFmSm1ua0FsaWtib21WN3VFdFpMZ3VEVFFlRnBoQnQyT0lMMFhyN01OR29TWSt6eHRYVWk1K0ZmM2llQlpURFlKUnNpRVFMS09RZGVmTkV6QUUzekEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg1MTY2NTkzCWZpbGU6TW9vbnZhdWx0XzEuNjUuMF94NjRfZW4tVVMubXNpLnppcApaZDFFczMzMWRPMGtRUzlGYlU2NUd2bkJ1RE9tQythQTBUaXozS1dJcHpYZHluTnFJbkdBRXpjdjFrNldNNHMzOGRER3ZMZHU3TFlBNGduWkIyNExBdz09Cg==",
-      "url": "https://github.com/squiter/moonvault-site/releases/download/v1.65.0/Moonvault_1.65.0_x64_en-US.msi.zip"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUVBsMXBrQkpNeGF4VThqZFFNb01ORCtYSnNBdWlsR0ZMdklaZHFTcld2WW84SlhyUFkyZUduN0lrMlN6TGVCeTNjOEVaZUpSK0FkNkpkWUYwd0pORlhuclU4c1BZSmdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg1MzMyNDQyCWZpbGU6TW9vbnZhdWx0XzEuNjUuMV94NjRfZW4tVVMubXNpLnppcAp5N0xBVElhaXBEOGNQYVIrZWxJNUgrcUlwYzFkT1Mza2xSRWtaUmdIU1FGZVg1cW5sMzh4ZmY5RGFZalZSYVpEMEZIclF6QThOVFN1cUpmUStuUVFDdz09Cg==",
+      "url": "https://github.com/squiter/moonvault-site/releases/download/v1.65.1/Moonvault_1.65.1_x64_en-US.msi.zip"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUVBsMXBrQkpNeFFpL3FvWG1RTjVMSVFZNnpreGNQdzJjdmJQbmw5ZklnWEc3aVoyWFozeTN2MmNsOU9BU0p3MXRXVFh6UU1aQzBLL1cxWTJMVGh6OVR5d2Zia0tIaGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg1MTY1ODMzCWZpbGU6TW9vbnZhdWx0LmFwcC50YXIuZ3oKSC9OQlJOajIrMXp2Q2grdnhLbnJiWU5CMys4bDlCVXlNM0haTDVZclZUVG03cXNZT0NIVmVEeWJJb0cveG5TK05HNi9rTXd4WU9NTWlEUkJ5N0xpQ0E9PQo=",
-      "url": "https://github.com/squiter/moonvault-site/releases/download/v1.65.0/Moonvault_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUVBsMXBrQkpNeFNoTENpazExSGdxano5cGFJN1dCL1pQdUM4NVdlQmpDS1J6VGJJWHFNL2tZb3NkNlVpVGVQY1drbWJzYVlKT1lpVGloUmh1b3BRM0N2Q1hQT3FnNmc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg1MzMxNzM5CWZpbGU6TW9vbnZhdWx0LmFwcC50YXIuZ3oKRGkxOFd1bm5rY0ljMWp3eTJEYjFlZUFhUTJYcHJVbVV3N2ZIQ2U3MDg4aCtSNGtLNE1HQlFaL2pVQzVPUVNVdXhZZ3NXUjVyOGlRTFZMTHJwTmlhRHc9PQo=",
+      "url": "https://github.com/squiter/moonvault-site/releases/download/v1.65.1/Moonvault_aarch64.app.tar.gz"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUVBsMXBrQkpNeFFpL3FvWG1RTjVMSVFZNnpreGNQdzJjdmJQbmw5ZklnWEc3aVoyWFozeTN2MmNsOU9BU0p3MXRXVFh6UU1aQzBLL1cxWTJMVGh6OVR5d2Zia0tIaGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg1MTY1ODMzCWZpbGU6TW9vbnZhdWx0LmFwcC50YXIuZ3oKSC9OQlJOajIrMXp2Q2grdnhLbnJiWU5CMys4bDlCVXlNM0haTDVZclZUVG03cXNZT0NIVmVEeWJJb0cveG5TK05HNi9rTXd4WU9NTWlEUkJ5N0xpQ0E9PQo=",
-      "url": "https://github.com/squiter/moonvault-site/releases/download/v1.65.0/Moonvault_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUVBsMXBrQkpNeFNoTENpazExSGdxano5cGFJN1dCL1pQdUM4NVdlQmpDS1J6VGJJWHFNL2tZb3NkNlVpVGVQY1drbWJzYVlKT1lpVGloUmh1b3BRM0N2Q1hQT3FnNmc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg1MzMxNzM5CWZpbGU6TW9vbnZhdWx0LmFwcC50YXIuZ3oKRGkxOFd1bm5rY0ljMWp3eTJEYjFlZUFhUTJYcHJVbVV3N2ZIQ2U3MDg4aCtSNGtLNE1HQlFaL2pVQzVPUVNVdXhZZ3NXUjVyOGlRTFZMTHJwTmlhRHc9PQo=",
+      "url": "https://github.com/squiter/moonvault-site/releases/download/v1.65.1/Moonvault_aarch64.app.tar.gz"
     }
   }
 }
